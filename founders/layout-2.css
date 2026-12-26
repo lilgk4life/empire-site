@@ -1,0 +1,53 @@
+/* Founders page 2. Loaded after ../style.css; layout.css stays untouched for the way back. */
+.f2 { padding: 0 0 56px; }
+.f2 p, .f2 li { font-size: 16px; line-height: 1.7; color: #b7b3a8; }
+.f2 p { margin: 0 0 18px; }
+.f2 strong { color: var(--bone); font-weight: 700; }
+.f2 ul { margin: 0 0 22px; padding-left: 21px; }
+.f2 li { padding-left: 3px; margin-bottom: 10px; }
+.f2 li::marker { color: var(--brass); font-size: .7em; }
+.f2 h1, .f2 h2 { color: var(--bone); font-family: Georgia, 'Times New Roman', serif; font-weight: 400; text-wrap: balance; }
+.f2 h1 { margin: 0 0 16px; font-size: clamp(32px, 9vw, 42px); line-height: 1.08; letter-spacing: -.035em; }
+.f2 h2 { margin: 0 0 20px; font-size: 29px; line-height: 1.2; letter-spacing: -.025em; }
+.f2 figure { margin: 0; }
+.f2 img { display: block; width: 100%; height: auto; }
+.f2 .banner { margin: 0 -24px 26px; }
+.f2 .shot img, .f2 .door img { border: 1px solid #343733; }
+.f2 .shot { margin-top: 32px; }
+.f2 figcaption { margin-top: 10px; font-size: 14px; line-height: 1.55; color: var(--ash); }
+.f2 .door { width: min(100%, 320px); margin: 0 auto 30px; }
+.f2 section + section { margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--line); }
+.f2 .cta { margin: 22px 0 20px; }
+.f2 a.go { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; border: 1px solid #dfc27d; background: #cbb06c; color: var(--ink); font: 700 14px/1 Arial, Helvetica, sans-serif; letter-spacing: .18em; text-decoration: none; }
+.f2 a.go:hover { background: #d8bf7e; }
+.f2 a.go:focus-visible { outline: 2px solid var(--bone); outline-offset: 3px; }
+.f2 .facts p { margin: 0 0 6px; font-size: 15px; line-height: 1.6; }
+.f2 .more { color: var(--brass); }
+.f2 .mail { color: var(--brass); text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.f2 .sign { margin: 28px 0 0; padding-top: 22px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.6; color: var(--bone); }
+@media (max-width: 600px) {
+  .founders-page .header { min-height: 0; padding: 14px 0 0; border-bottom: 0; }
+  .founders-page .brand { font-size: 10px; min-height: 20px; }
+  .founders-page .nav { margin-top: 4px; font-size: 11px; }
+  .founders-page .nav a { min-height: 44px; }
+  .f2 .banner { margin-bottom: 20px; }
+  .f2 .first p { line-height: 1.55; margin-bottom: 12px; }
+  .f2 .first .cta { margin: 16px 0 16px; }
+}
+@media (min-width: 601px) {
+  .f2 .banner { margin: 28px 0 40px; }
+  .f2 .banner img { border: 1px solid #343733; }
+  .f2 a.go { display: inline-flex; width: auto; min-width: 240px; padding: 0 34px; }
+  .f2 .text { max-width: 720px; }
+}
+@media (min-width: 801px) {
+  .f2 { padding-bottom: 80px; }
+  .f2 .pair { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); column-gap: 56px; align-items: start; }
+  .f2 .pair.letter { grid-template-columns: 340px minmax(0, 1fr); }
+  .f2 .shot { margin-top: 6px; }
+  .f2 .door { width: 100%; margin: 0; }
+  .f2 h1 { font-size: clamp(42px, 4.4vw, 58px); }
+  .f2 h2 { font-size: 34px; }
+  .f2 p, .f2 li { font-size: 17px; }
+  .f2 section + section { margin-top: 60px; padding-top: 60px; }
+}
